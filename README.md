@@ -52,12 +52,14 @@ I build **operating systems** from scratch for embedded platforms:
   <img src="https://img.shields.io/badge/GDB-809CC9?style=for-the-badge&logo=gnubash&logoColor=white"/>
   <img src="https://img.shields.io/badge/Make-A42E2B?style=for-the-badge&logo=make&logoColor=white"/>
   <img src="https://img.shields.io/badge/CMake-03234B?style=for-the-badge&logo=cmake&logoColor=white"/>
+  <img src="https://img.shields.io/badge/WinIDEA-663399?style=for-the-badge"/>
 </p>
 <h2>🧩 Debuggers and Flashers</h2>
 <p align="left">
   <img src="https://img.shields.io/badge/PEMicro-CycloneFX-FF6600?style=for-the-badge&logo=nxp&logoColor=white"/>
   <img src="https://img.shields.io/badge/STMicro-STLink-00599C?style=for-the-badge&logo=stmicroelectronics&logoColor=white"/>
   <img src="https://img.shields.io/badge/Segger-JLink-2C3E50?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/iSystem-IC5000-A42E2B?style=for-the-badge"/>
 </p>
 <h2>🔧 Version Control</h2>
 <p align="left">
