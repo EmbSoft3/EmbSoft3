@@ -1,7 +1,12 @@
-![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FEmbSoft3&countColor=%23263759)
+<p align="left">
+  <a href="https://www.youtube.com/@EmbSoft3" target="_blank"><img src="https://img.shields.io/badge/Youtube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.lafabriquedumcu.com" target="_blank"><img src="https://img.shields.io/badge/Lafabriquedumcu.com-34A853?style=for-the-badge" alt="Lafabriquedumcu.com"/></a>
+  <a href="https://www.linkedin.com/in/mathieu-renard-6465a5401/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2FEmbSoft3"><img src="https://api.visitorbadge.io/api/daily?path=https%3A%2F%2Fgithub.com%2FEmbSoft3&label=VISITORS%20TODAY&countColor=%23263759" /></a>
+</p>
 
 ---
->[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=2000&color=2A292F&vCenter=true&multiline=true&width=480&lines=%F0%9F%93%A1+Hey+guys%2C+I'm+EmbSoft3+%F0%9F%98%8E!+)](https://git.io/typing-svg)
+>[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=2000&vCenter=true&width=435&lines=%F0%9F%93%A1+Hey+guys%2C+I'm+EmbSoft3+%F0%9F%98%8E!)](https://git.io/typing-svg)
 ---
 
 I build **operating systems** from scratch for embedded platforms:
